@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音小站与小红书游戏选题"
+  short_description: "查三个游戏站，用国内热点和评论筛玩法，选定后开发、测试并分端打包"
+  default_prompt: "用 $douyin-xhs-game-scout 查三个游戏站，结合近期国内热点和真实评论，给我 3 个原创候选，推荐 1 个，等我选定后再动手。"
